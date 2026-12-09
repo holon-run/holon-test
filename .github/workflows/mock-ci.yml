@@ -14,4 +14,5 @@ jobs:
         run: |
           echo "holon-test mock CI (dev-flow canary verification)"
           echo "head sha: $GITHUB_SHA"
-          echo "mock CI completed successfully"
+          echo "simulating CI failure to verify the failure-path event"
+          exit 1
