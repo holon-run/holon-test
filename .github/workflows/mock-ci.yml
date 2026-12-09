@@ -1,0 +1,17 @@
+name: Mock CI
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  mock-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run mock CI check
+        run: |
+          echo "holon-test mock CI (dev-flow canary verification)"
+          echo "head sha: $GITHUB_SHA"
+          echo "mock CI completed successfully"
